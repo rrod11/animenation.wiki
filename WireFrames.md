@@ -4,7 +4,7 @@
 
 # Anime Blog 
 
-![AnimeBlog drawio](https://github.com/rrod11/animenation/assets/138027440/5459e258-6a47-40f8-a9e3-36bf431e6d2b)
+![AnimeBlog drawio (1)](https://github.com/rrod11/animenation/assets/138027440/bef6fcbc-0ee4-418d-973b-9ee431a3e36c)
 
 # Review Form Feature
 

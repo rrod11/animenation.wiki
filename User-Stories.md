@@ -12,7 +12,7 @@ Welcome to the animenation wiki!#
  * the website will inform user of the failed validations, and keep the form as it is
  * Keeping the form as it is would be beneficial to the user sign up experience 
 
-** Log In 
+##  Log In 
 
 
 # Anime Boards 

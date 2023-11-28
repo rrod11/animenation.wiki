@@ -56,7 +56,6 @@ Welcome to the animenation wiki!#
 * Users that are signed in will have the option to delete any anime post/blog that they created
  *  On the `/anime/<int:id>/delete` page: 
   * user will be asked if they are sure they want to delete the post and be notified that once the blog is deleted it will no longer be assesible
-  * if the blog has accumulated 10 reviews or a total of 10 likes the blog will no longer be able to be deleted unless you have admin rights
   * Site will redirect the user to the main page immediately upon deletion of the blog 
 
 

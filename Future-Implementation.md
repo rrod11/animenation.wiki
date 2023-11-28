@@ -10,6 +10,13 @@ Welcome to the animenation wiki!#
 
 * Users that are signed in will be able to dislike animes  
 
+## Search 
+
+* Users will be able to search for shows based off of the type of anime as well as the name
+
+## Tags 
+
+* Users will be able to add tags to shows so that other users can see if the show is bloody gory or romantic and decide off that if they want to give it a watch
 
 ## Anime Deletion Refusal
 

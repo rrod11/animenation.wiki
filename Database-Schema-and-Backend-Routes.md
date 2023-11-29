@@ -1,6 +1,6 @@
 # Database Schema 
 
-![Untitled](https://github.com/rrod11/animenation/assets/138027440/b183a735-3dec-4c72-b90a-7c955cd3ec3f)
+![Capstone initial ](https://github.com/rrod11/animenation/assets/138027440/9cfd9024-5fd7-4d0d-bfa2-87babddf4266)
 
 #  Backend Routes
 
